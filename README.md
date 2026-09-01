@@ -1,4 +1,4 @@
-# Safe-Environment
+﻿# Safe-Environment
 
 ![Language](https://img.shields.io/badge/Language-C%23-blue.svg)
 ![Framework](https://img.shields.io/badge/.NET-8.0-purple.svg)
@@ -21,13 +21,13 @@ The project is structured to ensure maintainability and scalability:
 ## 🚀 Getting Started
 To get this project running on your local machine:
 1. Ensure you have the [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) installed.
-2. Clone this repository: `git clone https://github.com/Markyy0411/Safe-Environment.git`
+2. Clone this repository: `git clone https://github.com/MarkAngelGuevarra/Safe-Environment.git`
 3. Navigate to the project directory: `cd "Safe Environment"`
 4. Run the application: `dotnet run`
 
 ## 📬 Let's Connect
 I am open to discussions regarding software engineering, .NET development, and environmental technology solutions.
 
-- **Developer**: Mark Guevarra
-- **GitHub**: [Markyy0411](https://github.com/Markyy0411)
+- **Developer**: Mark Angel Guevarra
+- **GitHub**: [MarkAngelGuevarra](https://github.com/MarkAngelGuevarra)
 - **Email**: [marcangelguevarra@gmail.com](mailto:marcangelguevarra@gmail.com)
